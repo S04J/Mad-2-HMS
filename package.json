@@ -1,0 +1,11 @@
+{
+  "name": "hms-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "serve . -s",
+    "start": "serve . -s"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
